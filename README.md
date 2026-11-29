@@ -25,9 +25,9 @@
 <br/>
 <br/>
 
-<a href="https://github.com/42randomuser"><img src="https://img.shields.io/badge/GitHub-42randomuser-f5b942?style=flat-square&labelColor=050505" alt="GitHub" /></a>
+<a href="https://42randomuser.github.io/"><img src="https://img.shields.io/badge/live-42randomuser.github.io-f5b942?style=flat-square&labelColor=050505" alt="Live site" /></a>
 &nbsp;
-<img src="https://img.shields.io/badge/stack-HTML%20%2F%20CSS%20%2F%20JS-b9b3a6?style=flat-square&labelColor=050505" alt="Stack" />
+<a href="https://github.com/42randomuser"><img src="https://img.shields.io/badge/GitHub-42randomuser-b9b3a6?style=flat-square&labelColor=050505" alt="GitHub" /></a>
 &nbsp;
 <img src="https://img.shields.io/badge/theme-amber%20HUD-c8881a?style=flat-square&labelColor=050505" alt="Theme" />
 
