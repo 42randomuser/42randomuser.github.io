@@ -1,93 +1,138 @@
 <!--
   ∅ Portfolio — école 42
-  Site statique amber HUD. Anonyme.
+  Pas de ## / --- : GitHub ajoute des traits gris sous les titres.
+  Titres + séparateurs = SVG centrés.
 -->
 
 <div align="center">
 
-  <img src="assets/readme-banner.svg" alt="∅ Portfolio — école 42" width="100%" />
+<img src="assets/readme-banner.svg" alt="∅ Portfolio — école 42" width="100%" />
 
-  <br/><br/>
+<br/>
+<br/>
 
-  <img src="avatar.png" width="96" height="96" alt="∅" />
+<img src="avatar.png" width="96" height="96" alt="∅" />
 
-  <br/><br/>
+<br/>
+<br/>
 
-  <p>
-    <strong>Portfolio technique anonyme</strong><br/>
-    Cursus 42 (tronc commun) · side projects · systèmes, réseaux, cyber
-  </p>
+<strong>Portfolio technique anonyme</strong>
 
-  <p>
-    <a href="https://github.com/42randomuser"><img src="https://img.shields.io/badge/GitHub-42randomuser-f5b942?style=flat-square&labelColor=050505" alt="GitHub" /></a>
-    &nbsp;
-    <img src="https://img.shields.io/badge/stack-HTML%20%2F%20CSS%20%2F%20JS-b9b3a6?style=flat-square&labelColor=050505" alt="Stack" />
-    &nbsp;
-    <img src="https://img.shields.io/badge/theme-amber%20HUD-c8881a?style=flat-square&labelColor=050505" alt="Theme" />
-  </p>
+<br/>
 
-  <img src="assets/readme-divider.svg" alt="" width="640" />
+<sub>Cursus 42 (tronc commun) · side projects · systèmes, réseaux, cyber</sub>
 
-</div>
+<br/>
+<br/>
 
-## Aperçu
+<a href="https://github.com/42randomuser"><img src="https://img.shields.io/badge/GitHub-42randomuser-f5b942?style=flat-square&labelColor=050505" alt="GitHub" /></a>
+&nbsp;
+<img src="https://img.shields.io/badge/stack-HTML%20%2F%20CSS%20%2F%20JS-b9b3a6?style=flat-square&labelColor=050505" alt="Stack" />
+&nbsp;
+<img src="https://img.shields.io/badge/theme-amber%20HUD-c8881a?style=flat-square&labelColor=050505" alt="Theme" />
 
-Site multipage, sombre, animations HUD (fond vivant, réticule, skill tree, curseur custom).
+<br/>
+<br/>
 
-| Page | Contenu |
-|:-----|:--------|
-| **Accueil** | Hero ∅ + cible |
-| **Profil** | Compétences / skill tree |
-| **Parcours** | Étapes du cursus 42 |
-| **Projets** | Cursus 42 · side projects |
-| **Contact** | Lien GitHub |
+<img src="assets/readme-divider.svg" alt="" width="420" />
 
-<img src="assets/readme-divider.svg" alt="" width="520" />
+<br/>
+<br/>
 
-## Lancer en local
+<img src="assets/readme-title-apercu.svg" alt="Aperçu" width="200" />
 
-<div align="center">
-  <img src="assets/readme-typing.svg" alt="Serveur local" width="720" />
-</div>
+<br/>
+<br/>
 
-```bash
-# depuis la racine du dépôt
-python -m http.server 3000 --bind 127.0.0.1
-```
+<em>Site multipage · fond animé · réticule · skill tree · curseur custom</em>
 
-Ouvre [http://127.0.0.1:3000](http://127.0.0.1:3000).
+<br/>
+<br/>
 
-> Astuce : n’importe quel serveur statique convient (`npx serve`, etc.).
+<sub>
+Accueil — hero ∅ + cible<br/>
+Profil — compétences / skill tree<br/>
+Parcours — étapes du cursus 42<br/>
+Projets — cursus 42 · side projects<br/>
+Contact — GitHub
+</sub>
 
-<img src="assets/readme-divider.svg" alt="" width="520" />
+<br/>
+<br/>
 
-## Structure
+<img src="assets/readme-divider.svg" alt="" width="420" />
 
-```text
+<br/>
+<br/>
+
+<img src="assets/readme-title-local.svg" alt="Lancer en local" width="240" />
+
+<br/>
+<br/>
+
+<img src="assets/readme-typing.svg" alt="Serveur local" width="640" />
+
+<br/>
+<br/>
+
+<code>python -m http.server 3000 --bind 127.0.0.1</code>
+
+<br/>
+<br/>
+
+<sub>Puis ouvrir <a href="http://127.0.0.1:3000">http://127.0.0.1:3000</a></sub>
+
+<br/>
+<br/>
+
+<img src="assets/readme-divider.svg" alt="" width="420" />
+
+<br/>
+<br/>
+
+<img src="assets/readme-title-structure.svg" alt="Structure" width="220" />
+
+<br/>
+<br/>
+
+<pre>
 Portfolio/
-├── index.html          # Accueil
-├── styles.css          # Thème amber HUD + animations
-├── main.js             # Interactions, curseur, reveals
+├── index.html
+├── styles.css
+├── main.js
 ├── avatar.png
-├── signal/             # Profil
-├── pipeline/           # Parcours
-├── travail/            # Projets (+ fiches)
+├── signal/
+├── pipeline/
+├── travail/
 ├── contact/
-└── assets/             # Visuels README / SVGs
-```
+└── assets/
+</pre>
 
-<img src="assets/readme-divider.svg" alt="" width="520" />
+<br/>
 
-## Stack
+<img src="assets/readme-divider.svg" alt="" width="420" />
 
-- HTML sémantique · CSS moderne · JS vanilla  
-- Typo : Syne + IBM Plex  
-- Accessible : `prefers-reduced-motion`, skip-link, focus visibles  
+<br/>
+<br/>
 
-<div align="center">
+<img src="assets/readme-title-stack.svg" alt="Stack" width="160" />
 
-  <img src="assets/readme-divider.svg" alt="" width="420" />
+<br/>
+<br/>
 
-  <p><sub>∅ — le signal, pas le nom.</sub></p>
+<sub>
+HTML · CSS · JS vanilla<br/>
+Syne + IBM Plex<br/>
+prefers-reduced-motion · skip-link · focus visibles
+</sub>
+
+<br/>
+<br/>
+
+<img src="assets/readme-divider.svg" alt="" width="320" />
+
+<br/>
+
+<sub>∅ — le signal, pas le nom.</sub>
 
 </div>
