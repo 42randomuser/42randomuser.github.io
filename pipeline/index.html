@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Parcours école 42 : tronc commun, puis side projects." />
+  <meta name="theme-color" content="#050505" />
+  <title>Parcours — ∅ · école 42</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:ital,wght@0,300;0,400;0,500;1,400&family=Syne:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+  <link rel="icon" href="/avatar.png" type="image/png" />
+</head>
+<body>
+  <div class="bg-live" aria-hidden="true">
+    <div class="bg-live__orb bg-live__orb--a"></div>
+    <div class="bg-live__orb bg-live__orb--b"></div>
+    <div class="bg-live__orb bg-live__orb--c"></div>
+    <div class="bg-live__grid"></div>
+    <div class="bg-live__haze"></div>
+  </div>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="scanlines" aria-hidden="true"></div>
+  <a class="skip" href="#contenu">Aller au contenu</a>
+  <nav class="topnav" aria-label="Navigation principale">
+    <a class="topnav__mark" href="/" aria-label="Accueil">∅</a>
+    <button class="topnav__toggle" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
+    <div class="topnav__links" id="nav-links">
+      <a href="/">Accueil</a>
+      <a href="/signal/">Profil</a>
+      <a href="/pipeline/" aria-current="page">Parcours</a>
+      <a href="/travail/">Projets</a>
+      <a href="/contact/">Contact</a>
+    </div>
+    <a class="topnav__cta" href="https://github.com/42randomuser" target="_blank" rel="noopener noreferrer">GitHub</a>
+  </nav>
+
+  <div class="page">
+  <header class="page-hero">
+    <div class="page-hero__glow" aria-hidden="true"></div>
+    <div class="page-hero__inner">
+      <p class="eyebrow">Parcours</p>
+      <h1 class="page-title">Cursus 42 et side projects.</h1>
+      <p class="page-lede">Le common core (tronc commun) regroupe push_swap, Born2beRoot et piscine-python. Aucun dépôt cursus n’est une piscine. Les side projects viennent en complément.</p>
+    </div>
+  </header>
+  <main class="page__main" id="contenu">
+    <section class="section section--tight">
+      <div class="section__inner pipe-board">
+        <ol class="pipe" id="pipe">
+          <li class="pipe__stage is-active" data-stage="0" data-title="Fondations C" data-detail="Bases du cursus 42 en C : structures, Makefile, norme, peer-évaluation. push_swap fait partie de cette montée en compétences algorithmiques.">
+            <span class="pipe__tick">01</span>
+            <div class="pipe__body">
+              <h3>Fondations C</h3>
+              <p>C, Shell, Make — dont push_swap (tronc commun).</p>
+            </div>
+          </li>
+          <li class="pipe__stage" data-stage="1" data-title="Common core — systèmes et Python" data-detail="Born2beRoot et piscine-python font partie du common core : sysadmin durci d’un côté, Python de l’autre.">
+            <span class="pipe__tick">02</span>
+            <div class="pipe__body">
+              <h3>Common core — systèmes et Python</h3>
+              <p>Born2beRoot et piscine-python (common core).</p>
+            </div>
+          </li>
+          <li class="pipe__stage" data-stage="2" data-title="Domaines" data-detail="Montée vers réseaux, forensic et cybersécurité — domaines ciblés en parallèle du tronc commun.">
+            <span class="pipe__tick">03</span>
+            <div class="pipe__body">
+              <h3>Domaines</h3>
+              <p>Réseaux, forensic, cyber.</p>
+            </div>
+          </li>
+          <li class="pipe__stage" data-stage="3" data-title="Side projects" data-detail="Projets personnels hors sujet : BlackCat (OSINT), bot-protect, 42tui-client, PULSE, vitrine restaurant, discord-afk-bot.">
+            <span class="pipe__tick">04</span>
+            <div class="pipe__body">
+              <h3>Side projects</h3>
+              <p>OSINT, bots, TUI, utilitaires, front-end.</p>
+            </div>
+          </li>
+        </ol>
+        <aside class="pipe__detail" aria-live="polite">
+          <p class="pipe__detail-label">Détail</p>
+          <h2 class="pipe__detail-title" id="pipe-detail-title">Fondations C</h2>
+          <p class="pipe__detail-body" id="pipe-detail-body">Bases du cursus 42 en C : structures, Makefile, norme, peer-évaluation. push_swap fait partie de cette montée en compétences algorithmiques.</p>
+          <div class="pipe__clock" aria-hidden="true">
+            <span>Étape</span>
+            <div class="pipe__clock-bar"><i id="pipe-fill"></i></div>
+            <span id="pipe-val">01 / 04</span>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <p class="footer__mark"><span aria-hidden="true">∅</span> · Étudiant à l’école 42</p>
+    <p><a href="https://github.com/42randomuser" target="_blank" rel="noopener noreferrer">GitHub</a></p>
+  </footer>
+  <script src="/main.js"></script>
+</body>
+</html>

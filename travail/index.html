@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Projets classés : cursus 42 (tronc commun) et side projects." />
+  <meta name="theme-color" content="#050505" />
+  <title>Projets — ∅ · école 42</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:ital,wght@0,300;0,400;0,500;1,400&family=Syne:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+  <link rel="icon" href="/avatar.png" type="image/png" />
+</head>
+<body>
+  <div class="bg-live" aria-hidden="true">
+    <div class="bg-live__orb bg-live__orb--a"></div>
+    <div class="bg-live__orb bg-live__orb--b"></div>
+    <div class="bg-live__orb bg-live__orb--c"></div>
+    <div class="bg-live__grid"></div>
+    <div class="bg-live__haze"></div>
+  </div>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="scanlines" aria-hidden="true"></div>
+  <a class="skip" href="#contenu">Aller au contenu</a>
+  <nav class="topnav" aria-label="Navigation principale">
+    <a class="topnav__mark" href="/" aria-label="Accueil">∅</a>
+    <button class="topnav__toggle" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
+    <div class="topnav__links" id="nav-links">
+      <a href="/">Accueil</a>
+      <a href="/signal/">Profil</a>
+      <a href="/pipeline/">Parcours</a>
+      <a href="/travail/" aria-current="page">Projets</a>
+      <a href="/contact/">Contact</a>
+    </div>
+    <a class="topnav__cta" href="https://github.com/42randomuser" target="_blank" rel="noopener noreferrer">GitHub</a>
+  </nav>
+
+  <div class="page">
+  <header class="page-hero">
+    <div class="page-hero__glow" aria-hidden="true"></div>
+    <div class="page-hero__inner">
+      <p class="eyebrow">Projets</p>
+      <h1 class="page-title">Deux catégories.</h1>
+      <p class="page-lede">Deux catégories : common core (tronc commun) du cursus 42, et side projects. Tous les dépôts cursus sur GitHub font partie du common core — aucun module de piscine.</p>
+    </div>
+  </header>
+  <main class="page__main" id="contenu">
+    <section class="section section--tight" id="cursus">
+      <div class="section__inner">
+        <p class="eyebrow">Catégorie 01</p>
+        <h2 class="section__title">Cursus 42</h2>
+        <p class="section__lede">Common core — push_swap, Born2beRoot, piscine-python (common core, pas une piscine).</p>
+        <ul class="work-list">
+          <li>
+            <a class="work-row" href="/travail/pushswap/">
+              <span>
+                <span class="work-row__meta">Cursus 42 · Common core · C</span>
+                <span class="work-row__name">push_swap</span>
+                <span class="work-row__desc">Tri d’entiers sur deux piles avec stratégies adaptées au désordre des données.</span>
+              </span>
+              <span class="work-row__go" aria-hidden="true">→</span>
+            </a>
+          </li>
+          <li>
+            <a class="work-row" href="/travail/born2beroot/">
+              <span>
+                <span class="work-row__meta">Cursus 42 · Common core · Sysadmin</span>
+                <span class="work-row__name">Born2beRoot</span>
+                <span class="work-row__desc">Serveur Debian durci : chiffrement, LVM, pare-feu, SSH et supervision.</span>
+              </span>
+              <span class="work-row__go" aria-hidden="true">→</span>
+            </a>
+          </li>
+          <li>
+            <a class="work-row" href="/travail/piscine-python/">
+              <span>
+                <span class="work-row__meta">Cursus 42 · Common core · Python</span>
+                <span class="work-row__name">piscine-python</span>
+                <span class="work-row__desc">Modules Python du common core (tronc commun).</span>
+              </span>
+              <span class="work-row__go" aria-hidden="true">→</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+    <section class="section" id="sides">
+      <div class="section__inner">
+        <p class="eyebrow">Catégorie 02</p>
+        <h2 class="section__title">Side projects</h2>
+        <p class="section__lede">Projets personnels hors sujet 42 — outils, OSINT, bots, front-end.</p>
+        <ul class="work-list">
+          <li>
+            <a class="work-row" href="/travail/bot-protect/">
+              <span>
+                <span class="work-row__meta">Side project · JavaScript · Discord</span>
+                <span class="work-row__name">bot-protect</span>
+                <span class="work-row__desc">Bot de modération multi-serveurs : anti-raid, anti-spam, rôles staff et journaux.</span>
+              </span>
+              <span class="work-row__go" aria-hidden="true">→</span>
+            </a>
+          </li>
+          <li>
+            <a class="work-row" href="/travail/blackcat/">
+              <span>
+                <span class="work-row__meta">Side project · Node · OSINT</span>
+                <span class="work-row__name">BlackCat</span>
+                <span class="work-row__desc">Console locale de recherche et d’OSINT : auth, bases SQLite et clonage de sites.</span>
+              </span>
+              <span class="work-row__go" aria-hidden="true">→</span>
+            </a>
+          </li>
+          <li>
+            <a class="work-row" href="/travail/42tui-client/">
+              <span>
+                <span class="work-row__meta">Side project · Python · TUI</span>
+                <span class="work-row__name">42tui-client</span>
+                <span class="work-row__desc">Client terminal pour projets 42, notes et activité de développement.</span>
+              </span>
+              <span class="work-row__go" aria-hidden="true">→</span>
+            </a>
+          </li>
+          <li>
+            <a class="work-row" href="/travail/utils-windows/">
+              <span>
+                <span class="work-row__meta">Side project · C# · Windows</span>
+                <span class="work-row__name">PULSE (utils_Windows)</span>
+                <span class="work-row__desc">Utilitaire WPF natif : supervision RAM/CPU/disque et outils système.</span>
+              </span>
+              <span class="work-row__go" aria-hidden="true">→</span>
+            </a>
+          </li>
+          <li>
+            <a class="work-row" href="/travail/opanama/">
+              <span>
+                <span class="work-row__meta">Side project · TypeScript · Front-end</span>
+                <span class="work-row__name">Vitrine restaurant</span>
+                <span class="work-row__desc">Site vitrine moderne pour un restaurant — présentation produit et navigation soignée.</span>
+              </span>
+              <span class="work-row__go" aria-hidden="true">→</span>
+            </a>
+          </li>
+          <li>
+            <a class="work-row" href="/travail/discord-afk-bot/">
+              <span>
+                <span class="work-row__meta">Side project · JavaScript</span>
+                <span class="work-row__name">discord-afk-bot</span>
+                <span class="work-row__desc">Bot Discord : mode absence et réponses automatiques aux DMs et mentions.</span>
+              </span>
+              <span class="work-row__go" aria-hidden="true">→</span>
+            </a>
+          </li>
+        </ul>
+        <p class="section__lede" style="margin-top:3rem;margin-bottom:1.25rem">Tous les dépôts sur GitHub.</p>
+        <a class="btn btn--primary" href="https://github.com/42randomuser?tab=repositories" target="_blank" rel="noopener noreferrer">Voir les dépôts</a>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <p class="footer__mark"><span aria-hidden="true">∅</span> · Étudiant à l’école 42</p>
+    <p><a href="https://github.com/42randomuser" target="_blank" rel="noopener noreferrer">GitHub</a></p>
+  </footer>
+  <script src="/main.js"></script>
+</body>
+</html>

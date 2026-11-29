@@ -1,0 +1,96 @@
+﻿<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Étudiant à l’école 42. Portfolio technique : systèmes, réseaux, cybersécurité. Projets du cursus et projets personnels." />
+  <meta name="theme-color" content="#050505" />
+  <title>∅ — Portfolio · école 42</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:ital,wght@0,300;0,400;0,500;1,400&family=Syne:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+  <link rel="icon" href="/avatar.png" type="image/png" />
+</head>
+<body>
+  <div class="bg-live" aria-hidden="true">
+    <div class="bg-live__orb bg-live__orb--a"></div>
+    <div class="bg-live__orb bg-live__orb--b"></div>
+    <div class="bg-live__orb bg-live__orb--c"></div>
+    <div class="bg-live__grid"></div>
+    <div class="bg-live__haze"></div>
+  </div>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="scanlines" aria-hidden="true"></div>
+  <a class="skip" href="#contenu">Aller au contenu</a>
+  <nav class="topnav" aria-label="Navigation principale">
+    <a class="topnav__mark" href="/" aria-label="Accueil">∅</a>
+    <button class="topnav__toggle" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
+    <div class="topnav__links" id="nav-links">
+      <a href="/" aria-current="page">Accueil</a>
+      <a href="/signal/">Profil</a>
+      <a href="/pipeline/">Parcours</a>
+      <a href="/travail/">Projets</a>
+      <a href="/contact/">Contact</a>
+    </div>
+    <a class="topnav__cta" href="https://github.com/42randomuser" target="_blank" rel="noopener noreferrer">GitHub</a>
+  </nav>
+
+  <div class="page">
+  <header class="hero" id="top">
+    <div class="hero__hud" aria-hidden="true">
+      <div class="hero__field"></div>
+      <div class="hero__corners"><i></i><i></i><i></i><i></i></div>
+    </div>
+    <div class="hero__stage">
+      <div class="hero__content">
+        <p class="brand">∅</p>
+        <h1 class="headline">Étudiant à l’école 42.<br />Systèmes, réseaux, cyber.</h1>
+        <p class="lede">Portfolio technique anonyme — cursus 42 (tronc commun) et side projects.</p>
+        <div class="cta">
+          <a class="btn btn--primary" href="/travail/">Voir les projets</a>
+          <a class="btn btn--ghost" href="/pipeline/">Parcours 42</a>
+        </div>
+      </div>
+      <div class="hero__focus" aria-hidden="true">
+        <div class="hero__reticule">
+          <span></span><span></span><span></span><span></span>
+          <i class="hero__crosshair"></i>
+        </div>
+        <img class="hero__avatar" src="/avatar.png" alt="" width="320" height="320" decoding="async" fetchpriority="high" />
+      </div>
+    </div>
+    <a class="scroll-hint" href="#apercu" aria-label="Continuer"><span class="scroll-hint__line"></span></a>
+  </header>
+  <main class="page__main" id="contenu">
+    <section class="section home-strip" id="apercu">
+      <div class="section__inner">
+        <p class="eyebrow">Navigation</p>
+        <h2 class="section__title reveal-ready">Sections</h2>
+        <p class="section__lede reveal-ready">Profil, parcours 42, projets par catégorie et contact via GitHub.</p>
+        <a class="home-strip__link" href="/signal/">
+          <span><span class="home-strip__kicker">01</span><br /><span class="home-strip__label">Profil — compétences et formation</span></span>
+          <span aria-hidden="true">→</span>
+        </a>
+        <a class="home-strip__link" href="/pipeline/">
+          <span><span class="home-strip__kicker">02</span><br /><span class="home-strip__label">Parcours — étapes du cursus 42</span></span>
+          <span aria-hidden="true">→</span>
+        </a>
+        <a class="home-strip__link" href="/travail/">
+          <span><span class="home-strip__kicker">03</span><br /><span class="home-strip__label">Projets — cursus 42 et side projects</span></span>
+          <span aria-hidden="true">→</span>
+        </a>
+        <a class="home-strip__link" href="/contact/">
+          <span><span class="home-strip__kicker">04</span><br /><span class="home-strip__label">Contact — GitHub</span></span>
+          <span aria-hidden="true">→</span>
+        </a>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <p class="footer__mark"><span aria-hidden="true">∅</span> · Étudiant à l’école 42</p>
+    <p><a href="https://github.com/42randomuser" target="_blank" rel="noopener noreferrer">GitHub</a></p>
+  </footer>
+  <script src="/main.js"></script>
+</body>
+</html>
